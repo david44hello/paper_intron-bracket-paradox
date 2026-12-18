@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "IntronBracket",
+  "definition_names": [],
+  "theorem_names": [
+    "IntronBracket.eq_3_spatial_decomp",
+    "IntronBracket.sec_2_2_norm_invariance",
+    "IntronBracket.thm_2_1_part1",
+    "IntronBracket.thm_2_1_part2_signed_error",
+    "IntronBracket.thm_2_1_part2_uniform_bound",
+    "IntronBracket.thm_2_1_part2_sharpness",
+    "IntronBracket.thm_2_1_part2_exp_decay",
+    "IntronBracket.thm_2_1_part2_non_onesided",
+    "IntronBracket.thm_2_1_regimes_I_II",
+    "IntronBracket.thm_2_1_regime_III",
+    "IntronBracket.thm_2_1_regime_IV",
+    "IntronBracket.rem_2_2_ablation_dep_det",
+    "IntronBracket.rem_2_2_R_gt_one_witness",
+    "IntronBracket.cor_2_3_ratio_bounds",
+    "IntronBracket.cor_2_3_cryptic_det",
+    "IntronBracket.cor_2_3_cryptic_witness",
+    "IntronBracket.prop_2_4_exon_bound",
+    "IntronBracket.prop_2_4_coding_barrier",
+    "IntronBracket.prop_2_4_kl_nonneg",
+    "IntronBracket.cor_2_5_causal_vanishing"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,185 @@
+\begin{thebibliography}{20}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Robberson et~al.(1990)Robberson, Cote, and Berget]{robberson1990exon}
+B.~L. Robberson, G.~J. Cote, and S.~M. Berget.
+\newblock Exon definition may facilitate splice site selection in {RNAs} with
+  multiple exons.
+\newblock \emph{Molecular and Cellular Biology}, 10\penalty0 (1):\penalty0
+  84--94, 1990.
+\newblock \doi{10.1128/mcb.10.1.84-94.1990}.
+
+\bibitem[Berget(1995)]{berget1995exon}
+S.~M. Berget.
+\newblock Exon recognition in vertebrate splicing.
+\newblock \emph{Journal of Biological Chemistry}, 270\penalty0 (6):\penalty0
+  2411--2414, 1995.
+\newblock \doi{10.1074/jbc.270.6.2411}.
+
+\bibitem[De~Conti et~al.(2013)De~Conti, Baralle, and Buratti]{deconti2013exon}
+L.~De~Conti, M.~Baralle, and E.~Buratti.
+\newblock Exon and intron definition in pre-{mRNA} splicing.
+\newblock \emph{WIREs RNA}, 4\penalty0 (1):\penalty0 49--60, 2013.
+\newblock \doi{10.1002/wrna.1140}.
+
+\bibitem[Sterner et~al.(1996)Sterner, Carlo, and
+  Berget]{sterner1996recognition}
+D.~A. Sterner, T.~Carlo, and S.~M. Berget.
+\newblock Architectural limits on split genes.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 93\penalty0
+  (26):\penalty0 15081--15085, 1996.
+\newblock \doi{10.1073/pnas.93.26.15081}.
+
+\bibitem[Fox-Walsh et~al.(2005)Fox-Walsh, Dou, Lam, Hung, Baldi, and
+  Hertel]{foxwalsh2005architecture}
+K.~L. Fox-Walsh, Y.~Dou, B.~J. Lam, S.~P. Hung, P.~F. Baldi, and K.~J. Hertel.
+\newblock The architecture of pre-{mRNAs} affects mechanisms of splice-site
+  pairing.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 102\penalty0
+  (45):\penalty0 16176--16181, 2005.
+\newblock \doi{10.1073/pnas.0508489102}.
+
+\bibitem[Sakabe and de~Souza(2007)]{sakabe2007intron}
+N.~J. Sakabe and S.~J. de~Souza.
+\newblock Sequence features responsible for intron retention in human.
+\newblock \emph{BMC Genomics}, 8:\penalty0 59, 2007.
+\newblock \doi{10.1186/1471-2164-8-59}.
+
+\bibitem[Tammer et~al.(2022)Tammer, Hameiri, Keydar, Roy, Ashkenazy-Titelman,
+  Custodio, Sason, Shayevitch, Rodriguez-Vaello, Rino, Lev~Maor, Carmo-Fonseca,
+  Shav-Tal, and Ast]{tammer2022gene}
+L.~Tammer, O.~Hameiri, I.~Keydar, V.~R. Roy, A.~Ashkenazy-Titelman,
+  N.~Custodio, I.~Sason, R.~Shayevitch, V.~Rodriguez-Vaello, J.~Rino,
+  G.~Lev~Maor, M.~Carmo-Fonseca, Y.~Shav-Tal, and G.~Ast.
+\newblock Gene architecture directs splicing outcome in separate nuclear
+  spatial regions.
+\newblock \emph{Molecular Cell}, 82\penalty0 (5):\penalty0 1021--1034.e8, 2022.
+\newblock \doi{10.1016/j.molcel.2022.02.001}.
+
+\bibitem[Brixi et~al.(2026)Brixi, Durrant, Ku, Poli, Brockman, Chang, Gonzalez,
+  King, Li, Merchant, Nagpal, Nguyen, Ricci-Tam, Romero, Sun, Taghibakshi,
+  Vorontsov, Yang, Deng, Gorton, Nguyen, Wang, Adams, Baccus, Dillmann, Ermon,
+  Guo, Ilango, Janik, Lu, Mehta, Mofrad, Ng, Pannu, Re, Schmok, St.~John,
+  Sullivan, Zhu, Zynda, Balsam, Collison, Costa, Hernandez-Boussard, Ho, Liu,
+  McGrath, Powell, Burke, Goodarzi, Hsu, and Hie]{brixi2026evo2}
+G.~Brixi, M.~G. Durrant, J.~Ku, M.~Poli, G.~Brockman, D.~Chang, G.~A. Gonzalez,
+  S.~H. King, D.~B. Li, A.~T. Merchant, M.~Nagpal, E.~Nguyen, C.~Ricci-Tam,
+  D.~W. Romero, G.~Sun, A.~Taghibakshi, A.~Vorontsov, B.~Yang, M.~Deng,
+  L.~Gorton, N.~Nguyen, N.~K. Wang, E.~Adams, S.~A. Baccus, S.~Dillmann,
+  S.~Ermon, D.~Guo, R.~Ilango, K.~Janik, A.~X. Lu, R.~Mehta, M.~R.~K. Mofrad,
+  M.~Y. Ng, J.~Pannu, C.~Re, J.~C. Schmok, J.~St.~John, J.~Sullivan, K.~Zhu,
+  G.~Zynda, D.~Balsam, P.~Collison, A.~B. Costa, T.~Hernandez-Boussard, E.~Ho,
+  M.-Y. Liu, T.~McGrath, K.~Powell, D.~P. Burke, H.~Goodarzi, P.~D. Hsu, and
+  B.~L. Hie.
+\newblock Genome modelling and design across all domains of life with {Evo} 2.
+\newblock \emph{Nature}, 2026.
+\newblock \doi{10.1038/s41586-026-10176-5}.
+
+\bibitem[Dalla-Torre et~al.(2025)Dalla-Torre, Gonzalez, Mendoza-Revilla,
+  Lopez~Carranza, Grzywaczewski, Oteri, Dallago, Trop, de~Almeida, Sirelkhatim,
+  Richard, Skwark, Beguir, Lopez, and Pierrot]{dallatorre2025nucleotide}
+H.~Dalla-Torre, L.~Gonzalez, J.~Mendoza-Revilla, N.~Lopez~Carranza, A.~H.
+  Grzywaczewski, F.~Oteri, C.~Dallago, E.~Trop, B.~P. de~Almeida,
+  H.~Sirelkhatim, G.~Richard, M.~Skwark, K.~Beguir, M.~Lopez, and T.~Pierrot.
+\newblock Nucleotide {Transformer}: building and evaluating robust foundation
+  models for human genomics.
+\newblock \emph{Nature Methods}, 22\penalty0 (2):\penalty0 287--297, 2025.
+\newblock \doi{10.1038/s41592-024-02523-z}.
+
+\bibitem[Karollus et~al.(2024)Karollus, Hingerl, Gankin, Grosshauser, Klemon,
+  and Gagneur]{karollus2024species}
+A.~Karollus, J.~Hingerl, D.~Gankin, M.~Grosshauser, K.~Klemon, and J.~Gagneur.
+\newblock Species-aware {DNA} language models capture regulatory elements and
+  their evolution.
+\newblock \emph{Genome Biology}, 25:\penalty0 83, 2024.
+\newblock \doi{10.1186/s13059-024-03221-x}.
+
+\bibitem[Tomaz~da Silva et~al.(2025)Tomaz~da Silva, Karollus, Hingerl, Chen,
+  Ma, and Gagneur]{tomazdasilva2025nucleotide}
+P.~Tomaz~da Silva, A.~Karollus, J.~Hingerl, G.~Chen, Y.~Ma, and J.~Gagneur.
+\newblock Nucleotide dependency analysis of genomic language models.
+\newblock \emph{Nature Genetics}, 57:\penalty0 2805--2815, 2025.
+\newblock \doi{10.1038/s41588-025-02347-3}.
+
+\bibitem[Jaganathan et~al.(2019)Jaganathan, Kyriazopoulou~Panagiotopoulou,
+  McRae, Darbandi, Knowles, Li, Kosmicki, Arbelaez, Cui, Schwartz, Chow,
+  Kanterakis, Gao, Kia, Batzoglou, Sanders, and Farh]{jaganathan2019predicting}
+K.~Jaganathan, S.~Kyriazopoulou~Panagiotopoulou, J.~F. McRae, S.~F. Darbandi,
+  D.~Knowles, Y.~I. Li, J.~A. Kosmicki, J.~Arbelaez, W.~Cui, G.~B. Schwartz,
+  E.~D. Chow, E.~Kanterakis, H.~Gao, A.~Kia, S.~Batzoglou, S.~J. Sanders, and
+  K.~K.-H. Farh.
+\newblock Predicting splicing from primary sequence with deep learning.
+\newblock \emph{Cell}, 176\penalty0 (3):\penalty0 535--548.e24, 2019.
+\newblock \doi{10.1016/j.cell.2018.12.015}.
+
+\bibitem[Zeng and Li(2022)]{zeng2022predicting}
+T.~Zeng and Y.~I. Li.
+\newblock Predicting {RNA} splicing from {DNA} sequence using {Pangolin}.
+\newblock \emph{Genome Biology}, 23:\penalty0 103, 2022.
+\newblock \doi{10.1186/s13059-022-02664-4}.
+
+\bibitem[Morcos et~al.(2011)Morcos, Pagnani, Lunt, Bertolino, Marks, Sander,
+  Zecchina, Onuchic, Hwa, and Weigt]{morcos2011direct}
+F.~Morcos, A.~Pagnani, B.~Lunt, A.~Bertolino, D.~S. Marks, C.~Sander,
+  R.~Zecchina, J.~N. Onuchic, T.~Hwa, and M.~Weigt.
+\newblock Direct-coupling analysis of residue coevolution captures native
+  contacts across many protein families.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 108\penalty0
+  (49):\penalty0 E1293--E1301, 2011.
+\newblock \doi{10.1073/pnas.1111471108}.
+
+\bibitem[Cocco et~al.(2018)Cocco, Feinauer, Figliuzzi, Monasson, and
+  Weigt]{cocco2018inverse}
+S.~Cocco, C.~Feinauer, M.~Figliuzzi, R.~Monasson, and M.~Weigt.
+\newblock Inverse statistical physics of protein sequences: a key issues
+  review.
+\newblock \emph{Reports on Progress in Physics}, 81\penalty0 (3):\penalty0
+  032601, 2018.
+\newblock \doi{10.1088/1361-6633/aa9965}.
+
+\bibitem[Burge and Karlin(1997)]{burge1997prediction}
+C.~Burge and S.~Karlin.
+\newblock Prediction of complete gene structures in human genomic {DNA}.
+\newblock \emph{Journal of Molecular Biology}, 268\penalty0 (1):\penalty0
+  78--94, 1997.
+\newblock \doi{10.1006/jmbi.1997.0951}.
+
+\bibitem[Stanke and Waack(2003)]{stanke2003gene}
+M.~Stanke and S.~Waack.
+\newblock Gene prediction with a hidden {Markov} model and a new intron
+  submodel.
+\newblock \emph{Bioinformatics}, 19\penalty0 (Suppl 2):\penalty0 ii215--ii225,
+  2003.
+\newblock \doi{10.1093/bioinformatics/btg1080}.
+
+\bibitem[Dawes et~al.(2023)Dawes, Bournazos, Bryen, Bommireddipalli, Marchant,
+  Joshi, and Cooper]{dawes2023splicevault}
+R.~Dawes, A.~M. Bournazos, S.~J. Bryen, S.~Bommireddipalli, R.~G. Marchant,
+  H.~Joshi, and S.~T. Cooper.
+\newblock {SpliceVault} predicts the precise nature of variant-associated
+  mis-splicing.
+\newblock \emph{Nature Genetics}, 55\penalty0 (2):\penalty0 324--332, 2023.
+\newblock \doi{10.1038/s41588-022-01293-8}.
+
+\bibitem[Palmisano et~al.(2021)Palmisano, Vural, Zhao, and
+  Sonkin]{palmisano2021mutsplicedb}
+A.~Palmisano, S.~Vural, Y.~Zhao, and D.~Sonkin.
+\newblock {MutSpliceDB}: a database of splice sites variants with {RNA-seq}
+  based evidence on effects on splicing.
+\newblock \emph{Human Mutation}, 42\penalty0 (4):\penalty0 342--345, 2021.
+\newblock \doi{10.1002/humu.24185}.
+
+\bibitem[Canson et~al.(2023)Canson, Davidson, de~la Hoya, Parsons, Glubb,
+  Kondrashova, and Spurdle]{canson2023sai10kcalc}
+D.~M. Canson, A.~L. Davidson, M.~de~la Hoya, M.~T. Parsons, D.~M. Glubb,
+  O.~Kondrashova, and A.~B. Spurdle.
+\newblock {SpliceAI-10k} calculator for the prediction of pseudoexonization,
+  intron retention, and exon deletion.
+\newblock \emph{Bioinformatics}, 39\penalty0 (4):\penalty0 btad179, 2023.
+\newblock \doi{10.1093/bioinformatics/btad179}.
+
+\end{thebibliography}

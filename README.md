@@ -1,14 +1,14 @@
 # DNA Language Models Invert Human Splicing Wiring via Protein-Coding Grammar
 
 **Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))
-**Version:** v3
+**Version:** v4
 **Permanent record:** https://mathpreprints.org/CJCSN.EPEXH
-**Zenodo DOI (v3):** https://doi.org/10.5281/zenodo.25532100
+**Zenodo DOI (v3):** https://doi.org/10.5281/zenodo.25549544
 **Zenodo Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25364038
 **Hexagon preprint:** https://hexagonmath.org/2612.05139
 **Timestamp proofs:** https://github.com/david44hello/paper_intron-bracket-paradox/tree/main/timestamps
 
-[Read the v3 paper](paper/intron_bracket_paradox_v3.pdf) · [v3 LaTeX source](paper/intron_bracket_paradox_v3.tex)
+[Read the v3 paper](paper/intron_bracket_paradox_v4.pdf) · [v3 LaTeX source](paper/intron_bracket_paradox_v4.tex)
 
 ## Abstract
 

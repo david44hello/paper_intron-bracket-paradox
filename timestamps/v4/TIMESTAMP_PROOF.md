@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 02:49:19 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `fa0c3fdf8c41b78de0a5d574b5b6428d2678c10d1c56cf3857ede6af7e40028e`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 02:49:13 UTC** (signed by DigiCert, serial `0x50860B384F848B1D003ACD142648E516`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 02:49 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC** (block hash `00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `fa0c3fdf8c41b78de0a5d574b5b6428d2678c10d1c56cf3857ede6af7e40028e`) at **`2026-12-23 02:49:13 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `intron_bracket_paradox_v4.pdf.tsr` certifies `intron_bracket_paradox_v4.pdf` (SHA-256 `e4e8f62a46cbe207a680914645af77d325501c8a24714d832629ee768acfbb97`) at **`2026-12-23 02:49:13 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `fa0c3fdf8c41b78de0a5d574b5b6428d2678c10d1c56cf3857ede6af7e40028e`) — **Pending Bitcoin confirmation — submitted 2026-12-23 02:49 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `intron_bracket_paradox_v4.pdf.ots` certifies `intron_bracket_paradox_v4.pdf` (SHA-256 `e4e8f62a46cbe207a680914645af77d325501c8a24714d832629ee768acfbb97`) — **Pending Bitcoin confirmation — submitted 2026-12-23 02:49 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `fa0c3fdf8c41b78de0a5d574b5b6428d2678c10d1c56cf3857ede6af7e40028e`) — **Confirmed in Bitcoin block #981266 at `2026-12-23 03:27:48 UTC`** (block `00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f`).
+- **OpenTimestamps (`.ots`):** `intron_bracket_paradox_v4.pdf.ots` certifies `intron_bracket_paradox_v4.pdf` (SHA-256 `e4e8f62a46cbe207a680914645af77d325501c8a24714d832629ee768acfbb97`) — **Confirmed in Bitcoin block #981266 at `2026-12-23 03:27:48 UTC`** (block `00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25549544
